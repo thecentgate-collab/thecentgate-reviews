@@ -9,7 +9,7 @@
 
 ### 🔗 Official Links:
 - **Website:** [thecentgate.com](https://thecentgate.com)
-- **Latest Post:** [Check our new reviews here](https://thecentgate.com)
+- **Latest Post:** [Check our new reviews here](https://thecentgate.com/reviews)
 
 ---
 *Follow our GitHub for the latest updates on our blogging projects.*
